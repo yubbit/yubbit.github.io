@@ -2741,6 +2741,11 @@ input, select, textarea {
 				padding-right: 2em;
 			}
 
+			.wrapper.style2 {
+				padding-left: 2em;
+				padding-right: 2em;
+			}
+
 		/* Header */
 
 			#header {
@@ -3118,6 +3123,11 @@ input, select, textarea {
 
 			.wrapper {
 				padding: 3em 1em 3em 1em;
+			}
+
+			.wrapper.style2 {
+				padding-left: 1em;
+				padding-right: 1em;
 			}
 
 		/* Header */
