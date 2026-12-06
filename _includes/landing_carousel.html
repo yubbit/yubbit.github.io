@@ -1,7 +1,8 @@
 <section class="carousel">
     <div class="reel">
 
-        {% for post in site.portfolio limit:10 %}
+        {% assign portfolio = site.portfolio | sort: "date" | reverse %}
+        {% for post in portfolio limit:10 %}
         <article>
             <a href="{{ post.url }}" class="image featured">
                 <div style="width: 100%; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden;">

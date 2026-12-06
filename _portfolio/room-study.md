@@ -1,6 +1,7 @@
 ---
 layout: post_portfolio
 title: "Room Study"
+date: 2026-12-06
 teaser: /assets/portfolio/room-study/teaser.jpg
 excerpt: "My room and workstation at home"
 splat: /assets/portfolio/room-study/splat.sog

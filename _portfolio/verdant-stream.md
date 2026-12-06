@@ -1,6 +1,7 @@
 ---
 layout: post_portfolio
 title: "Verdant Stream"
+date: 2024-07-12
 teaser: /assets/portfolio/verdant-stream/teaser.png
 unity_embed: /assets/posts/2024-07-12-showcase
 excerpt: "Particle effects test using WebGPU."

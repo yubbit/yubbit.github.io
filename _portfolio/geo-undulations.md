@@ -1,6 +1,7 @@
 ---
 layout: post_portfolio
 title: "Geo Undulations"
+date: 2025-07-19
 teaser: /assets/portfolio/geo-undulations/teaser.png
 excerpt: Geographic data visualized with particles.
 ---
