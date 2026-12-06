@@ -8,7 +8,8 @@ RUN git clone https://github.com/github/pages-gem.git /src/gh/pages-gem
 # one step to exclude .build_deps from docker cache
 RUN apk update && apk add --no-cache --virtual .build_deps \
     make \
-    build-base && \
+    build-base \
+    openssl-dev && \
   bundle config local.github-pages /src/gh/pages-gem && \
   bundle install --gemfile=/src/gh/pages-gem/Gemfile && \
   apk del .build_deps
