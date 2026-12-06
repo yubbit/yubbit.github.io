@@ -3,7 +3,7 @@ services:
     build: .
     environment:
     - JEKYLL_ENV=development
-    image: gh-pages
+    image: gh-pages:personal
     command: sh -c "jekyll serve --watch --force_polling -H 0.0.0.0 -P 4000"
     volumes:
     - .:/src/site
