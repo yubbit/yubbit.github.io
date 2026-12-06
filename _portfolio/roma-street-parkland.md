@@ -1,6 +1,7 @@
 ---
 layout: post_portfolio
 title: "Roma Street Parkland 3D Scan"
+date: 2026-04-29
 teaser: /assets/portfolio/roma-street-parkland/teaser.jpg
 excerpt: "A 3D scan of Roma Street Parkland in Brisbane, Australia."
 ---

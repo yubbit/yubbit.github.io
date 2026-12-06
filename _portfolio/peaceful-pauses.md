@@ -1,6 +1,7 @@
 ---
 layout: post_portfolio
 title: "Peaceful Pauses"
+date: 2025-04-10
 teaser: /assets/portfolio/peaceful-pauses/teaser.jpg
 excerpt: "A scan of a cat sleeping next to a shop window."
 ---
