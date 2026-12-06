@@ -1,0 +1,2 @@
+<iframe class="splat-viewer" title="{{ page.title }} 3D scan" style="width: 100%; height: 75vh; border: none;" allow="fullscreen; xr-spatial-tracking"
+        src="/assets/supersplat-viewer/index.html?content={{ page.splat | url_encode }}&amp;settings={{ page.splat_settings | url_encode }}{% if page.poster %}&amp;poster={{ page.poster | url_encode }}{% endif %}"></iframe>
