@@ -1,7 +1,17 @@
 <div class="wrapper style2">
 
     {% assign portfolio = site.portfolio | sort: "date" | reverse %}
-    {% for post in portfolio limit:1 %}
+    {% assign featured_post = nil %}
+    {% for post in portfolio %}
+        {% if post.featured %}
+            {% assign featured_post = post %}
+            {% break %}
+        {% endif %}
+    {% endfor %}
+    {% unless featured_post %}
+        {% assign featured_post = portfolio.first %}
+    {% endunless %}
+    {% assign post = featured_post %}
     <article id="main" class="container special">
         {% if post.splat %}
         <a href="{{ post.url }}" class="image featured">
@@ -19,6 +29,5 @@
             <a href="{{ post.url }}" class="button">Continue Reading</a>
         </footer>
     </article>
-    {% endfor %}
 
 </div>
