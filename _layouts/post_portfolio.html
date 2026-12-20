@@ -6,9 +6,19 @@
 -->
 <html>
 	<head>
-		<title>{{ site.data.details.title }}</title>
+		{% assign og_img = page.teaser | default: page.poster %}
+		{% assign og_desc = page.excerpt | strip_html | normalize_whitespace | truncate: 200 %}
+		<title>{% if page.title %}{{ page.title }} — {{ site.data.details.title }}{% else %}{{ site.data.details.title }}{% endif %}</title>
 		<meta charset="utf-8" />
 		<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+		<meta property="og:site_name" content="{{ site.data.details.title }}" />
+		<meta property="og:title" content="{{ page.title }}" />
+		<meta property="og:description" content="{{ og_desc }}" />
+		<meta property="og:image" content="https://www.rsformoso.com{{ og_img }}" />
+		<meta property="og:url" content="https://www.rsformoso.com{{ page.url }}" />
+		<meta property="og:type" content="article" />
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:image" content="https://www.rsformoso.com{{ og_img }}" />
 		<link rel="stylesheet" href="/assets/css/main.css" />
 		<noscript><link rel="stylesheet" href="/assets/css/noscript.css" /></noscript>
 	</head>
